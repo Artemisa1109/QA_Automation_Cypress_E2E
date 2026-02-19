@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                  // más moderno que ES6
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],            // librerías actualizadas
+    "moduleResolution": "bundler",          // resuelve imports como Node
+    "esModuleInterop": true,             // soporta imports de libs comunes
+    "allowSyntheticDefaultImports": true,
+    "strict": true,                      // activa checks estrictos (opcional)
+    "skipLibCheck": true,                // evita errores de tipado en node_modules
+    "types": ["cypress", "node", "@4tw/cypress-drag-drop"],        // carga tipos de Cypress y Node
+    "sourceMap": true
+  },
+  "include": ["**/*.ts"]         // limita TS a tu carpeta de Cypress
+}
